@@ -1,8 +1,5 @@
 # 🏓 RAIL PONG
 
-![Python](https://shields.io)
-![Pygame](https://shields.io)
-![License](https://shields.io)
 
 Динамичная интерпретация классической аркады **Pong** на Python с использованием библиотеки **Pygame**, дополненная инерционной физикой, механикой рывка (Dash), процедурным 8-битным звуком и предиктивным ИИ.
 
@@ -37,7 +34,7 @@
 ### 🚀 Installation & Running
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/GolnikKirill/RAIL-PONG
    cd rail-pong
    ```
 2. **Install dependencies:**
@@ -90,7 +87,7 @@
 
 1. **Клонируйте репозиторий:**
    ```bash
-   git clone https://github.com
+   git clone https://github.com/GolnikKirill/RAIL-PONG
    cd rail-pong
    ```
 
